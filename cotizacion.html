@@ -1,0 +1,149 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>COTIZACICION</title>
+</head>
+	<style type="text/css">	
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+	background: linear-gradient(135deg,#ffb347,#ffe066,#7ed957);
+    min-height:100vh;
+}
+/*ENCABEZADO*/	
+header{
+    background:linear-gradient(135deg,#ffb347,#ffe066,#7ed957);
+    text-align:center;
+    padding:14PX
+}
+/*MENU*/
+nav{
+    background-color:#F7A03E;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:12px;
+    font-size:17px;
+}
+
+nav a:hover{
+    color:#020202;
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+    width:90%;
+    margin:auto;
+    padding:40px;
+
+    display:grid;
+    grid-template-columns:repeat(250px,1fr);
+    gap:20px;
+}
+
+/* CAJAS */
+
+.caja{
+    background-color:#213555;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+}
+
+.caja:hover{
+    transform:scale(1.05);
+    background-color:#00AAB3;
+}
+
+.caja h2{
+    color:#7EC8E3;
+    margin-bottom:15px;
+}
+
+.caja p{
+    line-height:1.6;
+    color:#E8F9FF;
+		}
+.form-simple {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ddd;
+}
+
+.form-simple label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: bold;
+}
+
+.form-simple input,
+.form-simple textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.form-simple button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.form-simple textarea {
+  height: 80px;
+}
+</style>
+<header>
+    <h1>COTIZACION</h1>
+    <p>BUENA VIBE, CERO CRUDA</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="Conocenos.html">Conocenos</a>
+    <a href="Menu.html">Menú</a>
+	<a href="paquetes.html">Paquetes</a>
+    <a href="contacto.html">Contacto</a>
+	<a href="cotizacion.html">Cotizacion</a>
+</nav>
+<div class="form-simple">
+  <form>
+    <label>Correo electrónico *</label>
+    <input type="email" required>
+    
+    <label>Celular *</label>
+    <input type="tel" required>
+    
+    <label>Fecha del Evento *</label>
+    <input type="date" required>
+    
+    <label>Lugar del Evento *</label>
+    <input type="text" required>
+    
+    <label>Número de invitados *</label>
+    <input type="number" required>
+    
+    <label>¿Qué quieres cotizar? *</label>
+    <textarea required></textarea>
+    
+    <button type="submit">Enviar</button>
+  </form>
+</div>
+</html>

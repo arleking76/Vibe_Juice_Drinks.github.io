@@ -1,0 +1,281 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Menu</title>
+</head>
+<style type="text/css"></style>
+	<h1 style="text-align: center;"> </h1>
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+	background: linear-gradient(135deg,#ffbe98, #f48fb1, #ce93d8, #81d4fa);
+    min-height:100vh;
+}
+
+/* ENCABEZADO */
+
+header{
+    background:linear-gradient(135deg,#ffbe98, #f48fb1, #ce93d8, #81d4fa);
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    color:#000000;
+    font-size:45px;
+}
+
+header p{
+    margin-top:10px;
+    color:#090000;
+    font-size:18px;
+}
+
+/* MENÚ */
+
+nav{
+    background-color:#F562F4;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:12px;
+    font-size:17px;
+}
+
+nav a:hover{
+    color:#020202;
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+    width:90%;
+    margin:auto;
+    padding:40px;
+
+    display:grid;
+    grid-template-columns:repeat(250px);
+    gap:20px;
+}
+
+/* CAJAS */
+
+.caja{
+    background-color:#213555;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+}
+
+.caja:hover{
+    transform:scale(1.05);
+    background-color:#00AAB3;
+}
+
+.caja h2{
+    color:#7EC8E3;
+    margin-bottom:15px;
+}
+
+.caja p{
+    line-height:1.6;
+    color:#E8F9FF;
+}
+
+/* PIE DE PÁGINA */
+
+footer{
+    background-color:#4800AF;
+    text-align:left;
+    padding:20px;
+    margin-top:20px;
+    color:#CDEFFF;
+}
+
+.menu-drinks{
+    width:90%;
+    margin:auto;
+}
+
+.drink{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:20px;
+    margin:25px 0;
+    border-radius:20px;
+    box-shadow:0px 4px 10px;
+}
+
+.drink img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.info{
+    flex:1;
+}
+
+.info h2{
+    margin-bottom:10px;
+    color:#fff;
+}
+
+.info p{
+    color:#fff;
+}
+
+/* Bubbly Pink */
+.bubbly{
+    background:linear-gradient(135deg,#ff66b3,#ffb6d9);
+}
+
+/* Mango Mint Breeze */
+.mango{
+    background:linear-gradient(135deg,#ffb347,#ffe066,#7ed957);
+}
+
+/* Watermelon Mint Mojito */
+.sandia{
+    background:linear-gradient(135deg,#ff4d6d,#ff8fa3,#6bcf63);
+}
+
+/* Fruit Punch */
+.punch{
+    background:linear-gradient(135deg,#c9184a,#ff4d6d,#ff758f);
+}
+
+/* Piña Colada */
+.pina{
+    background:linear-gradient(135deg,#fff4a3,#ffe066,#ffffff);
+}
+
+.pina h2,
+.pina p{
+    color:#;
+}
+.video{
+    text-align: center;
+    margin: 30px 0;
+}
+
+.video video{
+    max-width: 200px;
+    border-radius: 10px;
+}
+.contenedor-video{
+    width: 100%;
+    text-align: center;
+    margin: 30px 0;
+}
+
+.contenedor-video video{
+    width: 50%;
+    max-width: 300px;
+    border-radius: 10px;
+
+}	
+
+
+</style>
+
+<header>
+    <h1>MENU</h1>
+    <p>Bebidas con alcohol y sin  alcohol</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+	<a href="conocenos.html">Conocenos</a>
+	<a href="Menu.html">Menu</a>
+	<a href="paquetes.html">Paquetes </a>
+	<a href="contacto.html">Contacto</a>
+    <a href="cotizacion.html">Cotizacion</a>
+</nav>
+<section class="menu-drinks">
+
+    <div class="drink bubbly">
+        <img src="IMAGEN/pink.jpeg" alt="Bubbly Pink">
+        <div class="info">
+            <h2>Bubbly Pink</h2>
+            <p>
+                Una combinación vibrante, dulce y burbujeante para encender la noche.
+				
+                Ingredientes: Sprite, Pink Lemonade, fresas picadas y rodaja de limón.
+            </p>
+        </div>
+    </div>
+
+    <div class="drink mango">
+        <img src="IMAGEN/mango.jpeg" alt="Mango Mint Breeze">
+        <div class="info">
+            <h2>Mango Mint Breeze</h2>
+            <p>
+                Mango refrescante con un toque cítrico y mentolado.
+				
+                Ingredientes: Jugo de mango, hojas de menta, agua mineral o Sprite y rodaja de lima.
+            </p>
+        </div>
+    </div>
+
+    <div class="drink sandia">
+        <img src="IMAGEN/sandia.jpeg" alt="Watermelon Mint Mojito">
+        <div class="info">
+            <h2>Watermelon Mint Mojito</h2>
+            <p>
+                Frescura caribeña con el dulzor de la sandía y el toque de menta.
+				
+                Ingredientes: Sandía fresca, Sprite, jugo de lima, hojas de menta y hielo.
+            </p>
+        </div>
+    </div>
+
+    <div class="drink punch">
+        <img src="IMAGEN/fruta.jpeg" alt="Fruit Punch">
+        <div class="info">
+            <h2>Fruit Punch</h2>
+            <p>
+                Una explosión de sabor frutal con un toque divertido.
+				
+                Ingredientes: Fruit Punch, Sprite, frutos rojos y gomitas de cereza.
+            </p>
+        </div>
+    </div>
+
+    <div class="drink pina">
+        <img src="IMAGEN/pina.jpeg" alt="Piña Colada">
+        <div class="info">
+            <h2>Piña Colada</h2>
+            <p>
+                Tropical, cremosa y libre de alcohol, clasico para eventos selectos.
+				
+                Ingredientes: Crema de coco, jugo de piña, trozos de piña natural e hielo.
+            </p>
+        </div>
+    </div>
+</section>	
+	<div class="video">
+    <video width="500" controls>
+        <source src="VIDEO/video2.mp4" type="video/mp4">
+ </video>
+		<div class="contenedor-video">
+    <video controls autoplay muted loop>
+        <source src="VIDEO/GIFT.mp4" type="video/mp4">
+    </video>
+</div>
+</div>
+</html>
